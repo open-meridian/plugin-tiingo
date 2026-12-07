@@ -91,7 +91,7 @@ class Reader:
         one = lambda name: query.get(name, [""])[0]  # noqa: E731
         asked = {"subjects": [meridian.SubjectRef(entity_id=s) for s in query.get("subject", [])]}
         if query.get("dataset"):
-            asked["sources"] = SourceChoice(named=query["dataset"])
+            asked["sources"] = SourceChoice(named_datasets=query["dataset"])
         if one("kind"):
             asked["kinds"] = [one("kind")]
         if one("date"):
