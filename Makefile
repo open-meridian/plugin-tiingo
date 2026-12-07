@@ -31,7 +31,7 @@ MERIDIAN_BIN ?=
 CLI_CONTEXT := $(if $(MERIDIAN_BIN),--build-context cli=$(MERIDIAN_BIN),)
 
 # The released runtime `make e2e` proves the plugin against, by tag and
-# digest -- core's v22 at 8f03d84, by tag for now --
+# digest,
 # and core's plugin harness published with it, by the same commit's tag and
 # its digest, since a harness and a runtime of different commits may
 # disagree about the dashboard's pages. Moved together by a deliberate

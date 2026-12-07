@@ -4,7 +4,7 @@ An [Open Meridian](https://open-meridian.com) plugin that puts mutual funds'
 daily net asset values from [Tiingo](https://www.tiingo.com) into a
 deployment's lake: each fund you list, its NAV for each business day, so a
 reporting plugin can value a fund no exchange prices, such as VIGIX. It holds
-the `data` role, a data plugin. This is release 0.10.0. How to set it up and
+the `data` role, a data plugin. This is release 0.11.0. How to set it up and
 use it is in [docs/](docs/README.md); how a plugin like it is built is
 documented at [open-meridian.dev](https://open-meridian.dev).
 
@@ -94,7 +94,7 @@ limit was reached, the plugin waits and tries again.
     make ci-local                                  # lint, tests, plugin check, image, e2e: the pre-push gate
     make preview SHOTS=<dir>                       # each page in a browser with the kit, at 1440x900 and 390x844
 
-`make e2e` runs it on core's plugin harness (core v20, local) beside a
+`make e2e` runs it on core's plugin harness (core v31, 31c7ce7) beside a
 reading plugin, Tiingo's API unreachable: no key said with no token, then on
 sample data with VIGIX, VOO and NOSUCH listed,
 VIGIX alone served, its NAVs read back, a past day wanted and recorded, a
@@ -126,7 +126,7 @@ and contract v23's outcomes, a fund being no event contract. From 0.5.0 the
 dataset names the platform's US equity venues (NYSE markets) calendar, so the
 lake flags a NAV dated on a day it says is closed.
 
-**open-meridian 0.37.0 is on PyPI** and its base image on ghcr.io: the
+**open-meridian 0.38.0 is on PyPI** and its base image on ghcr.io: the
 runners install the pin from there. Locally the Makefile builds
 both from the sibling meridian-python checkout.
 
